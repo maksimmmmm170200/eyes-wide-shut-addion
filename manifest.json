@@ -1,0 +1,46 @@
+{
+"id": "eyes-wide-shut-addon",
+"version": "1.0.0",
+"name": "Eyes Wide Shut (2025) - Short Film",
+"description": "A gripping short crime film where a young woman’s murder by her unstable boyfriend begins a chilling loop of obsession and tragedy.",
+"logo": "https://i.imgur.com/f2o8SA0.jpeg",
+"background": "https://i.imgur.com/f2o8SA0.jpeg",
+"resources": [
+"stream",
+"meta"
+],
+"types": [
+"movie"
+],
+"idPrefixes": [
+"eyeswideshut2025"
+],
+"catalogs": [
+{
+"type": "movie",
+"id": "eyeswideshut2025",
+"name": "Eyes Wide Shut (Short Film)"
+}
+],
+"streams": {
+"eyeswideshut2025:movie": [
+{
+"title": "Watch on YouTube",
+"url": "https://youtu.be/v2zRwdkowWQ?si=kvkoYE0kflLTKshY",
+"externalUrl": "https://youtu.be/v2zRwdkowWQ?si=kvkoYE0kflLTKshY"
+}
+]
+},
+"meta": {
+"eyeswideshut2025:movie": {
+"id": "eyeswideshut2025:movie",
+"type": "movie",
+"name": "Eyes Wide Shut",
+"year": 2025,
+"poster": "https://i.imgur.com/f2o8SA0.jpeg",
+"description": "A girl is murdered by her psychopathic boyfriend — but her death becomes a haunting loop, repeating with other victims as the line between love and madness dissolves.",
+"genres": ["Short Film", "Crime"],
+"language": "English"
+}
+}
+}
